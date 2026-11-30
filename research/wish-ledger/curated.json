@@ -715,13 +715,15 @@
         "img": "verne-moon-projectile-arrival.webp",
         "year": "1865",
         "alt": "Engraving of Verne's bullet-shaped Moon projectile being delivered in Florida",
-        "cap": "Verne's projectile arrives at Stone's Hill, Florida. Engraving after Henri de Montaut."
+        "cap": "Verne's projectile arrives at Stone's Hill, Florida. Engraving after Henri de Montaut.",
+        "fit": "contain"
       },
       "now": {
         "img": "apollo11-recovery.webp",
         "year": "1969",
         "alt": "The Apollo 11 command module being hoisted aboard the USS Hornet",
-        "cap": "Apollo 11's command module Columbia is lifted aboard USS Hornet in the Pacific."
+        "cap": "Apollo 11's command module Columbia is lifted aboard USS Hornet in the Pacific.",
+        "pos": "50% 75%"
       },
       "text": "Three men, a launch from Florida, a splashdown in the Pacific and a ride home on a US Navy ship. [[Verne|https://en.wikipedia.org/wiki/From_the_Earth_to_the_Moon]] got all four. He fired them from a cannon, which would have killed them. The capsule on the right is named after that cannon.",
       "k": "verne"
@@ -731,7 +733,8 @@
         "img": "robida-telephonoscope.webp",
         "year": "1883",
         "alt": "Robida drawing of a man watching a theatre performance on a large oval screen at home",
-        "cap": "Albert Robida, theatre at home by téléphonoscope."
+        "cap": "Albert Robida, theatre at home by téléphonoscope.",
+        "fit": "contain"
       },
       "now": {
         "img": "baird-television.webp",
@@ -747,7 +750,8 @@
         "img": "gowy-fall-of-icarus.webp",
         "year": "c. 1637",
         "alt": "Baroque painting of Icarus falling as the wax of his wings melts",
-        "cap": "Jacob Peter Gowy after Rubens, The Fall of Icarus. The story is in Ovid, 8 CE."
+        "cap": "Jacob Peter Gowy after Rubens, The Fall of Icarus. The story is in Ovid, 8 CE.",
+        "pos": "50% 25%"
       },
       "now": {
         "img": "wright-first-flight.webp",
@@ -763,13 +767,15 @@
         "img": "shabti-met.webp",
         "year": "c. 1500 BCE",
         "alt": "An Egyptian shabti figurine and its miniature coffin",
-        "cap": "A shabti and its coffin. The spell on such figures goes back to about 1850 BCE."
+        "cap": "A shabti and its coffin. The spell on such figures goes back to about 1850 BCE.",
+        "fit": "contain"
       },
       "now": {
         "img": "unimate-1967.webp",
         "year": "1967",
         "alt": "A Unimate industrial robot arm pouring coffee for a woman in 1967",
-        "cap": "A Unimate robot pours coffee at a Los Angeles hotel."
+        "cap": "A Unimate robot pours coffee at a Los Angeles hotel.",
+        "pos": "50% 45%"
       },
       "text": "The [[shabti|https://en.wikipedia.org/wiki/Ushabti]] was buried with its owner and inscribed with a spell: when I am called to do work in the fields, you shall answer, here I am. The name is linked to the Egyptian word for answerer. Unimate started on a General Motors line in 1961.",
       "k": "shabti"
@@ -779,13 +785,15 @@
         "img": "yoshitoshi-change-moon.webp",
         "year": "1885",
         "alt": "Japanese woodblock print of Chang'e rising towards the full Moon",
-        "cap": "Tsukioka Yoshitoshi, Chang'e flees to the Moon. The legend is traceable to about 200 BCE."
+        "cap": "Tsukioka Yoshitoshi, Chang'e flees to the Moon. The legend is traceable to about 200 BCE.",
+        "pos": "50% 8%"
       },
       "now": {
         "img": "aldrin-on-moon.webp",
         "year": "1969",
         "alt": "Buzz Aldrin standing on the lunar surface",
-        "cap": "Buzz Aldrin on the Moon, photographed by Neil Armstrong."
+        "cap": "Buzz Aldrin on the Moon, photographed by Neil Armstrong.",
+        "pos": "50% 0%"
       },
       "text": "Before the landing, Houston told the Apollo 11 crew about the girl called Chang'e who had lived on the Moon for four thousand years with a large rabbit. Michael Collins promised to keep an eye out for her. China's landers are named [[Chang'e|https://en.wikipedia.org/wiki/Chang%27e_4]] and its rovers Yutu, Jade Rabbit.",
       "k": "change"
