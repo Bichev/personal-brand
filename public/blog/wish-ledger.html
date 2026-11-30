@@ -65,6 +65,10 @@
         }
         @media (min-width: 761px) { :root { --vs: 1.18; } }
         @media (min-width: 1500px) { :root { --vs: 1.26; } }
+        /* wide screens: visuals take more room, the text column keeps its width */
+        @media (min-width: 1300px) { body .container { max-width: 1180px; } }
+        @media (min-width: 1600px) { body .container { max-width: 1360px; } body .pair img { height: 360px; } }
+        @media (min-width: 1900px) { body .container { max-width: 1500px; } body .pair img { height: 400px; } }
         /* the hero is a dark painting in both themes */
         .hero { --text-primary: #e8e6e3; --text-secondary: #bdb9b2; --text-muted: #84817a; --accent: #c9a227; --border: rgba(201,162,39,0.2); color: var(--text-primary); }
         :root {}
@@ -218,7 +222,7 @@
         /* ============ VISUAL SYSTEM ============ */
         .viz { background: var(--bg-secondary); border: 1px solid var(--border-subtle); padding: 28px; margin: 44px 0; position: relative; }
         .viz-title { font-family: 'JetBrains Mono', monospace; font-size: calc(10px * var(--vs)); letter-spacing: 2px; text-transform: uppercase; color: var(--accent); margin-bottom: 6px; }
-        .viz-sub { font-size: calc(12px * var(--vs)); color: var(--text-muted); margin-bottom: 20px; font-family: 'JetBrains Mono', monospace; line-height: 1.6; max-width: 760px; }
+        .viz-sub { font-size: calc(12px * var(--vs)); color: var(--text-muted); margin-bottom: 20px; font-family: 'JetBrains Mono', monospace; line-height: 1.6; max-width: calc(760px * var(--vs)); }
         .viz-controls { display: flex; gap: 8px; margin-bottom: 18px; flex-wrap: wrap; align-items: center; }
         .viz-btn {
             font-family: 'JetBrains Mono', monospace; font-size: calc(11px * var(--vs)); letter-spacing: 0.5px;
@@ -230,7 +234,7 @@
         .viz-btn i { display: inline-block; width: 7px; height: 7px; border-radius: 50%; margin-right: 6px; vertical-align: 1px; }
         .viz-caption {
             font-family: 'JetBrains Mono', monospace; font-size: calc(11.5px * var(--vs)); color: var(--text-muted);
-            margin-top: 16px; line-height: 1.7; border-left: 2px solid var(--border); padding-left: 14px; max-width: 780px;
+            margin-top: 16px; line-height: 1.7; border-left: 2px solid var(--border); padding-left: 14px; max-width: calc(780px * var(--vs));
         }
         .viz-readouts { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 12px; margin-top: 18px; }
         .ro { background: var(--bg-card); border: 1px solid var(--border-subtle); padding: 12px 14px; }
