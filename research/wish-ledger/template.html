@@ -215,7 +215,7 @@
         .morning { display: grid; grid-template-columns: repeat(auto-fill, minmax(215px, 1fr)); gap: 12px; }
         .mcard {
             background: var(--bg-card); border: 1px solid var(--border-subtle); padding: 16px 16px 14px;
-            cursor: pointer; text-align: left; color: inherit; font: inherit; min-height: 168px;
+            cursor: pointer; text-align: left; color: inherit; font: inherit; min-height: 168px; border-top: 2px solid var(--wc);
             display: flex; flex-direction: column; transition: border-color 0.2s, background 0.2s;
         }
         .mcard:hover { border-color: var(--border); }
@@ -227,6 +227,20 @@
         .mcard .t { transition: color 0.4s; }
         .mcard.seen .t { color: var(--accent); }
         .mcard.cur { border-color: var(--border); }
+        .mclock { box-shadow: 0 -14px 0 var(--bg-secondary); }
+        .morning .mcard, .morning .mcard:hover, .morning .mcard.cur, .morning .mcard.on { border-top-color: var(--wc); }
+        @media (min-width: 761px) {
+            .morning { grid-template-columns: 1fr; gap: 0; }
+            .mcard { display: grid; grid-template-columns: 200px 1fr auto; column-gap: 18px; align-items: baseline; min-height: 0; padding: 11px 16px 11px 14px; border: 0; border-top: 1px solid var(--border-subtle); border-left: 3px solid var(--wc); }
+            .mcard:last-child { border-bottom: 1px solid var(--border-subtle); }
+            .morning .mcard, .morning .mcard:hover, .morning .mcard.cur, .morning .mcard.on { border-color: var(--border-subtle); border-left-color: var(--wc); }
+            .mcard .now { margin-top: 0; }
+            .mcard .hint { margin: 0; padding: 0; }
+            .mcard .tale { grid-column: 2 / -1; }
+            .mcard.cur { background: var(--bg-card-hover, rgba(255,255,255,0.03)); }
+            html.anim .mcard { opacity: 0.38; transition: opacity 0.5s, background 0.2s; }
+            html.anim .mcard.seen, html.anim .mcard.on, html.anim .mcard:hover, html.anim .mcard:focus-visible { opacity: 1; }
+        }
         .mcard .t { font-family: 'JetBrains Mono', monospace; font-size: 10px; letter-spacing: 1.5px; color: var(--text-muted); }
         .mcard .now { font-size: 14.5px; color: var(--text-primary); line-height: 1.5; margin-top: 8px; }
         .mcard .hint { margin-top: auto; padding-top: 10px; font-family: 'JetBrains Mono', monospace; font-size: 9.5px; letter-spacing: 1px; color: var(--accent); opacity: 0.75; text-transform: uppercase; }
@@ -1389,7 +1403,7 @@
             var el = $('morning-grid');
             el.innerHTML = C.morning.map(function (m, i) {
                 var w = WI[m.w];
-                return '<button class="mcard" data-i="' + i + '" style="border-top:2px solid ' + w.col + '">' +
+                return '<button class="mcard" data-i="' + i + '" style="--wc:' + w.col + '">' +
                     '<span class="t">' + esc(m.time) + ' &nbsp;/&nbsp; ' + esc(w.s.toUpperCase()) + '</span>' +
                     '<span class="now">' + esc(m.now) + '</span>' +
                     '<span class="tale"><b>' + esc(m.tale) + '</b><span>' + esc(m.does) + '</span>' +
