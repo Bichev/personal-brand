@@ -88,7 +88,7 @@ Raised by Vladimir, 30 November 2026: is the black page with this text width goo
 **Done.**
 - Body text is 17 px on a phone-sized window, rising to 20 px on wide screens. The text column is 36 times the text size (about 72 characters) and centred. Visuals keep the full 1,000 px.
 - Body grey is one step brighter on the dark page.
-- A light "paper" page, with a DARK / LIGHT button in the top bar. With no saved choice the page follows the system setting. The choice is saved under the same `theme` key the home page uses, so the two agree.
+- A light "paper" page, with a DARK / LIGHT button in the top bar. Light is the default, at Vladimir's request; the reader's choice is saved under its own key, `article-theme`. It does not share the home page's `theme` key, because the home page saves that key on every visit, which would have turned the article dark for anyone arriving from there.
 - Every colour in the visuals now comes from a variable, including the ten wish colours, which have darker versions for paper. The hero stays a dark painting in both.
 
 **Not done.** Margin notes on wide screens. Other articles have no light page.

@@ -20,8 +20,8 @@
     <script>
         (function () {
             var t = null;
-            try { t = localStorage.getItem('theme'); } catch (e) {}
-            if (t !== 'light' && t !== 'dark') t = window.matchMedia && window.matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark';
+            try { t = localStorage.getItem('article-theme'); } catch (e) {}
+            if (t !== 'light' && t !== 'dark') t = 'light';
             document.documentElement.setAttribute('data-theme', t);
         })();
     </script>
@@ -1448,7 +1448,7 @@
             b.addEventListener('click', function () {
                 var t = root.getAttribute('data-theme') === 'light' ? 'dark' : 'light';
                 root.setAttribute('data-theme', t);
-                try { localStorage.setItem('theme', t); } catch (e) {}
+                try { localStorage.setItem('article-theme', t); } catch (e) {}
                 label();
             });
         })();
