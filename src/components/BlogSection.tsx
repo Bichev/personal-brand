@@ -2,6 +2,7 @@
 
 import { useState } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
+import Image from 'next/image';
 import { FaClock, FaExternalLinkAlt, FaArrowRight, FaBookOpen, FaChevronDown, FaChevronUp } from 'react-icons/fa';
 import { Card } from './Card';
 import { Button } from './Button';
@@ -49,8 +50,26 @@ export function BlogSection({ className, id = 'blog' }: SectionProps) {
                   transition={{ duration: 0.4, delay: index >= visibleCount - PAGE_SIZE ? (index % PAGE_SIZE) * 0.08 : 0 }}
                   className="h-full"
                 >
-                  <Card className={`h-full flex flex-col group ${post.featured ? 'ring-1 ring-[#c9a84c]/20' : ''}`}>
-                    <div className="flex-grow">
+                  <Card className={`relative overflow-hidden h-full flex flex-col group ${post.featured ? 'ring-1 ring-[#c9a84c]/20' : ''}`}>
+                    {post.image && (
+                      <div className="absolute inset-0" aria-hidden="true">
+                        <Image
+                          src={post.image}
+                          alt=""
+                          fill
+                          sizes="(min-width: 1024px) 33vw, (min-width: 768px) 50vw, 100vw"
+                          className="object-cover transition-transform duration-500 ease-out group-hover:scale-105"
+                        />
+                        <div className="absolute inset-0 bg-gradient-to-b from-white/75 via-white/90 to-white dark:from-[#13131f]/70 dark:via-[#13131f]/90 dark:to-[#13131f]" />
+                      </div>
+                    )}
+                    <a
+                      href={href}
+                      {...(isLocal ? {} : { target: '_blank', rel: 'noopener noreferrer' })}
+                      aria-label={post.title}
+                      className="absolute inset-0 z-[2] rounded-xl focus-visible:outline focus-visible:outline-2 focus-visible:outline-[#c9a84c]"
+                    />
+                    <div className="relative flex-grow">
                       <div className="flex items-center justify-between mb-3">
                         <div className="flex items-center text-xs text-gray-400 dark:text-[#6b6860] font-mono">
                           <FaClock className="mr-1.5" size={10} />
@@ -81,18 +100,14 @@ export function BlogSection({ className, id = 'blog' }: SectionProps) {
                       </div>
                     </div>
                     
-                    <a 
-                      href={href} 
-                      {...(isLocal ? {} : { target: '_blank', rel: 'noopener noreferrer' })}
-                      className="flex items-center text-[#b8941f] dark:text-[#c9a84c] font-medium text-sm cursor-pointer hover:text-[#d4b65e] transition-colors"
-                    >
+                    <span className="relative flex items-center text-[#b8941f] dark:text-[#c9a84c] font-medium text-sm group-hover:text-[#d4b65e] transition-colors">
                       <span>{isLocal ? 'Read Article' : 'Read More'}</span>
                       {isLocal ? (
                         <FaBookOpen className="ml-2" size={12} />
                       ) : (
                         <FaArrowRight className="ml-2" size={12} />
                       )}
-                    </a>
+                    </span>
                   </Card>
                 </motion.div>
               );

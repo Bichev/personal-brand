@@ -24,6 +24,7 @@ export interface BlogPost {
   url?: string;
   source?: 'internal' | 'linkedin' | 'external';
   localPath?: string;
+  image?: string;
   featured?: boolean;
 }
 

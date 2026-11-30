@@ -185,6 +185,7 @@ export const PROJECTS: Project[] = [...ENTERPRISE_PROJECTS, ...PERSONAL_PROJECTS
 export const BLOG_POSTS: BlogPost[] = [
   {
     id: 'wish-ledger',
+    image: '/blog/covers/wish-ledger.jpg',
     title: "The Wish Ledger: You Live Inside Your Ancestors' Fairy Tales",
     excerpt: 'Flying carpets, mirrors that answer, servants made of bronze, water that heals. I collected 125 wishes from the myths and fairy tales of more than 40 cultures and checked each one against what exists today. Most of them have come true, for nearly everyone, and you used several before breakfast.',
     content: '',
@@ -198,6 +199,7 @@ export const BLOG_POSTS: BlogPost[] = [
   },
   {
     id: 'fat-tails',
+    image: '/blog/covers/fat-tails.jpg',
     title: 'Fat Tails: The Hidden Shape of Risk',
     excerpt: 'A bell curve says an 8-sigma day in the S&P 500 arrives once every 216 ages of the universe. I measured 8,437 trading days and found one every 5.6 years. Power laws, self-organised criticality and contagion, measured across 186 crypto pairs, 180 stocks and 33 years of index data, with five interactive visuals you can play with. Includes the part where I tried to trade it and the market said no.',
     content: '',
@@ -211,6 +213,7 @@ export const BLOG_POSTS: BlogPost[] = [
   },
   {
     id: 'agent-economy',
+    image: '/blog/agent-economy-assets/og-agent-economy.jpg',
     title: 'Anatomy of a Gold Rush: Three Months Inside the AI Agent Economy',
     excerpt: 'x402, ERC-8004, and what the on-chain data says about who\'s making money. An investigative long-read from inside the machine-payment economy: real volumes vs. headline numbers, a gateway that pays itself, mint-spam by the thousands, $4.5M honeypots — and the honest ledger of building a trust oracle that earned exactly $0. With animated system diagrams and interactive payment flows.',
     content: '',
@@ -224,6 +227,7 @@ export const BLOG_POSTS: BlogPost[] = [
   },
   {
     id: 'ficciones-gallery',
+    image: '/blog/covers/ficciones-gallery.jpg',
     title: 'Ficciones: Jorge Luis Borges\' Stories, Made Visible',
     excerpt: 'A companion gallery to AlgoArt. Twelve stories from Jorge Luis Borges\' Ficciones (1944) — a foundational work of Latin American magical realism — translated into interactive computational works: an infinite library, forking timelines, recursive dreams, a Tetragrammaton of murders. Each piece responds to drift, drill, and an invoked phrase.',
     content: '',
@@ -237,6 +241,7 @@ export const BLOG_POSTS: BlogPost[] = [
   },
   {
     id: 'algoart-gallery',
+    image: '/blog/covers/algoart-gallery.jpg',
     title: 'AlgoArt: Interactive Algorithmic Art Gallery',
     excerpt: 'Twelve interactive algorithmic art pieces — from Turing\'s reaction-diffusion to Lorenz attractors, L-system fractals, and Conway\'s Game of Life. Each paired with an educational deep-dive into the mathematics.',
     content: '',
@@ -250,6 +255,7 @@ export const BLOG_POSTS: BlogPost[] = [
   },
   {
     id: 'soul-as-interface',
+    image: '/blog/covers/soul-as-interface.jpg',
     title: 'Soul as Interface: Consciousness, Holographic Universe & the External Mind',
     excerpt: 'Are we agents plugged into a cosmic LLM? Exploring the hypothesis that the body is merely an interface, consciousness is externally generated, and the universe operates as a holographic computation system.',
     content: '',
@@ -263,6 +269,7 @@ export const BLOG_POSTS: BlogPost[] = [
   },
   {
     id: 'humans-vs-ai-agents',
+    image: '/blog/covers/humans-vs-ai-agents.jpg',
     title: 'Humans vs AI Agents: A Comparative Research Framework',
     excerpt: 'A 14-dimension comparative framework examining humans, Hermes, OpenCLAW, and embodied robots across cognitive architecture, agency, inner life, and mortality — scoring what makes each form of intelligence unique.',
     content: '',
@@ -276,6 +283,7 @@ export const BLOG_POSTS: BlogPost[] = [
   },
   {
     id: 'machiavelli-ai-framework',
+    image: '/blog/covers/machiavelli-ai-framework.jpg',
     title: 'The Prince & The AI Revolution: A Machiavellian Power Analysis',
     excerpt: 'Applying Niccolò Machiavelli\'s strategic framework from "The Prince" to the modern AI revolution — analyzing power dynamics, Fortune vs. Virtù, and the strategic mistakes companies make today.',
     content: '',
@@ -289,6 +297,7 @@ export const BLOG_POSTS: BlogPost[] = [
   },
   {
     id: 'machiavelli-flowchart',
+    image: '/blog/covers/machiavelli-flowchart.jpg',
     title: 'The Prince — Strategic Decision Flowchart',
     excerpt: 'An interactive visual flowchart mapping Machiavelli\'s strategic decision framework: from acquiring power through maintaining it, adapted for the age of AI and technological disruption.',
     content: '',
@@ -302,6 +311,7 @@ export const BLOG_POSTS: BlogPost[] = [
   },
   {
     id: 'building-coinbase-mcp',
+    image: '/projects/coinbase-mcp1.jpg',
     title: 'I Built a Coinbase Chat Agent to Understand Model Context Protocol',
     excerpt: 'An open-source agent that turns the Coinbase API into a conversational tool using MCP, allowing natural language queries for real-time crypto data.',
     content: '',
@@ -375,6 +385,7 @@ export const BLOG_POSTS: BlogPost[] = [
 
   {
     id: 'ai-market-summarizer',
+    image: '/projects/stock-news.jpg',
     title: 'Automated Market Analysis: 1 Cent a Day to Save Hours of Searching',
     excerpt: 'How I built an automated system using OpenAI and Telegram to summarize stock/crypto trends from Reddit and X, delivering daily insights for less than a cent a day.',
     content: '',
