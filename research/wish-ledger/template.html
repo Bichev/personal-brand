@@ -155,8 +155,8 @@
         }
         h2 { font-family: 'Cormorant Garamond', serif; font-size: 1.9rem; font-weight: 400; margin-bottom: 20px; line-height: 1.25; }
         .section-label {
-            font-family: 'JetBrains Mono', monospace; font-size: 10px; letter-spacing: 2px;
-            text-transform: uppercase; color: var(--accent); margin-bottom: 32px; display: block;
+            font-family: 'JetBrains Mono', monospace; font-size: calc(11.5px * var(--vs)); letter-spacing: 2.5px;
+            text-transform: uppercase; color: var(--accent); margin-bottom: 24px; display: block;
         }
         h3 { font-family: 'Cormorant Garamond', serif; font-size: 1.35rem; font-weight: 600; margin-bottom: 16px; margin-top: 48px; }
         p { color: var(--text-secondary); margin-bottom: 20px; font-size: var(--fs); }
@@ -319,6 +319,7 @@
         .atlas .cell i { width: 7px; height: 7px; border-radius: 50%; display: block; }
         .atlas-mobile { display: none; }
         .detail { margin-top: 18px; border-top: 1px solid var(--border-subtle); padding-top: 16px; min-height: 120px; }
+        #map-detail { min-height: 0; }
         .detail h4 { font-family: 'JetBrains Mono', monospace; font-size: calc(10.5px * var(--vs)); letter-spacing: 1.5px; text-transform: uppercase; color: var(--accent); font-weight: 400; margin-bottom: 12px; }
         .tales { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 12px; }
         .tl { background: var(--bg-card); border: 1px solid var(--border-subtle); border-left: 2px solid var(--accent); padding: 13px 15px; }
