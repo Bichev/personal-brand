@@ -78,3 +78,19 @@ Raised by Vladimir, 25 November 2026, with The Atlantic's online features as the
 **Not done, by choice.** Count-up numbers, animated paragraphs, parallax on other pictures, and a pinned scene that holds the screen while content changes.
 
 **Status.** Done. Checked in a desktop and a phone-sized browser window. That window throttles scroll events, so the carpet drift and the smoothness of the table reveal are best judged on a real device.
+
+## 5. Reading comfort and a light page
+
+Raised by Vladimir, 30 November 2026: is the black page with this text width good to read, and is a single column right on a wide screen.
+
+**Measured before.** Body text 16.5 px on every screen, about 88 characters to a line, set at the left edge of a 1,000 px block.
+
+**Done.**
+- Body text is 17 px on a phone-sized window, rising to 20 px on wide screens. The text column is 36 times the text size (about 72 characters) and centred. Visuals keep the full 1,000 px.
+- Body grey is one step brighter on the dark page.
+- A light "paper" page, with a DARK / LIGHT button in the top bar. With no saved choice the page follows the system setting. The choice is saved under the same `theme` key the home page uses, so the two agree.
+- Every colour in the visuals now comes from a variable, including the ten wish colours, which have darker versions for paper. The hero stays a dark painting in both.
+
+**Not done.** Margin notes on wide screens. Other articles have no light page.
+
+**Status.** Done. Checked in both themes at laptop and phone width.
